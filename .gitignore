@@ -1,0 +1,8 @@
+# 课程课件 PDF（体积大、版权归课程，不随项目提交）
+files/*.pdf
+
+# 临时/中间文件
+_*.html
+images/_*
+*.pyc
+__pycache__/
