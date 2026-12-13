@@ -1,7 +1,7 @@
 # 作业三：工心复习助手（README）
 
 > 公开链接（GitHub Pages）：<https://bnu-engpsy-fall26.github.io/ZhangYiRui202411061039-hw3/>
-> 项目码：U5ADWR（公开）。下载密钥没有写在这里。
+> 项目码：J5AHRQ（公开）。下载密钥没有写在这里。
 
 
 
@@ -128,7 +128,7 @@
 
 **本地运行**：双击 `index.html` 即可（需联网调用课程大模型代理）。输入框提问，Enter 发送、Shift+Enter 换行。测试台是 `eval.html`，读取 `tests.js` 的 15 道题批量跑评估。
 
-**配置说明**：`config.js` 里 `PROJECT` 是我的项目码 U5ADWR，`VERSION` 当前是 `v3`，`MAX_TOKENS`=1800。跑正式评估前建议把 `AI_SUGGEST` 设为 `false`——否则新建对话时生成备选问题会额外消耗一次调用并写进日志，污染评估数据。
+**配置说明**：`config.js` 里 `PROJECT` 是我的项目码 J5AHRQ，`VERSION` 当前是 `v3`，`MAX_TOKENS`=1800。跑正式评估前建议把 `AI_SUGGEST` 设为 `false`——否则新建对话时生成备选问题会额外消耗一次调用并写进日志，污染评估数据。
 
 **哪些用了 AI、哪些是我自己判断的**：
 - 用了 AI：知识卡与人设文案的初稿起草、深挖技能说明、前端多会话侧栏的代码辅助、每轮对话的回答生成（这是智能体本身的功能）。
